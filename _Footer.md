@@ -1,1 +1,1 @@
-рш ш ь ащщеук
+Stay home and enjoy your life :)
